@@ -1,0 +1,100 @@
+@import url(https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Fugaz+One&display=swap);
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+canvas{
+  display: block;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+}
+
+#borde img{
+    width: 105%;
+}
+
+body{
+    background-color: rgb(240, 226, 211);
+}
+
+header{
+    position:fixed;
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+h2{
+    font-size: 40px;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: rgb(218, 101, 101);
+}
+
+#explicacion  div{
+    background-color: rgb(255, 255, 255);
+    height: 400px;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 5%;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+}
+#explicacion img{
+    width: 330px;
+    padding: 15px;
+    transition-property: all;
+    transition-duration: 1s;
+}
+#explicacion img:hover{
+    width: 340px;
+    height: auto;
+}
+
+#explicacion span{
+    font-family: "Fugaz One", sans-serif;
+    font-size: 30px;
+    color: rgb(215, 150, 90);
+}
+#explicacion p{
+    font-size: 20px;
+    color: black;
+}
+
+
+footer{
+    margin-top: 10px;
+    width: 105%;
+    background-color: rgb(153, 185, 175);
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+footer p{
+    font-size: 20px;
+    color: rgb(65, 36, 89);
+}
